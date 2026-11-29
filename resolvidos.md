@@ -48,6 +48,7 @@ Só entra aqui depois do AC.
 | 91 | [転倒数 (Chokudai 001 J)](https://atcoder.jp/contests/chokudai_S001/tasks/chokudai_S001_j) | AtCoder | Inversões com Fenwick (contagem por valor) | `solucoes/atcoder/chokudai_s001_j_inversions.py` |
 | 92 | [Shift and Inversions (ABC190 F)](https://atcoder.jp/contests/abc190/tasks/abc190_f) | AtCoder | Inversões com Fenwick + atualizar a resposta pelo que muda na rotação | `solucoes/atcoder/abc190_f_shift_and_inversions.py` |
 | 100 | [Friends (ABC177 D)](https://atcoder.jp/contests/abc177/tasks/abc177_d) | AtCoder | DSU (tamanho do maior grupo) | `solucoes/atcoder/abc177_d_friends.py` |
+| 103 | [Permutation Subsequence (ABC352 D)](https://atcoder.jp/contests/abc352/tasks/abc352_d) | AtCoder | Argsort (posição de cada valor) + deque monotônico (mín e máx da janela) | `solucoes/atcoder/abc352_d_permutation_subsequence.py` |
 | 25 | [Two Sum](https://leetcode.com/problems/two-sum/) | LeetCode | Dicionário (complemento) | `solucoes/leetcode/two_sum.java` |
 | 26 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | LeetCode | Lista ligada | `solucoes/leetcode/remove_duplicates_from_sorted_list.py` |
 | 27 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | LeetCode | Ordenação | `solucoes/leetcode/merge_sorted_array.py` |
