@@ -20,6 +20,8 @@ Só entra aqui depois do AC.
 | 98 | [Message Route](https://cses.fi/problemset/task/1667) | CSES 1667 | BFS + reconstruir o caminho pelo pai | `solucoes/cses/1667_message_route.py` |
 | 101 | [Road Reparation](https://cses.fi/problemset/task/1675) | CSES 1675 | Árvore geradora mínima (Prim com heap) | `solucoes/cses/1675_road_reparation.py` |
 | 102 | [Advertisement](https://cses.fi/problemset/task/1142) | CSES 1142 | Pilha monotônica (1º menor à esquerda e à direita de cada tábua) | `solucoes/cses/1142_advertisement.py` |
+| 104 | [Movie Festival](https://cses.fi/problemset/task/1629) | CSES 1629 | Interval scheduling (ordenar por fim) | `solucoes/cses/1629_movie_festival.py` |
+| 105 | [Sum of Two Values](https://cses.fi/problemset/task/1640) | CSES 1640 | Ordenar com o índice + dois ponteiros nas pontas | `solucoes/cses/1640_sum_of_two_values.py` |
 | 4 | [Reverse Permutation (ABC465 C)](https://atcoder.jp/contests/abc465/tasks/abc465_c) | AtCoder | Construção nas duas pontas, deque | `solucoes/atcoder/abc465_c_reverse_permutation.py` |
 | 5 | [Skill Up (ABC167 C)](https://atcoder.jp/contests/abc167/tasks/abc167_c) | AtCoder | DFS enumerando escolhas (pilha), poda | `solucoes/atcoder/abc167_c_skill_up.py` |
 | 6 | [Plumage Palette (ABC464 C)](https://atcoder.jp/contests/abc464/tasks/abc464_c) | AtCoder | Offline com ponteiro, dicionário de contagem | `solucoes/atcoder/abc464_c_plumage_palette.py` |
@@ -49,6 +51,8 @@ Só entra aqui depois do AC.
 | 92 | [Shift and Inversions (ABC190 F)](https://atcoder.jp/contests/abc190/tasks/abc190_f) | AtCoder | Inversões com Fenwick + atualizar a resposta pelo que muda na rotação | `solucoes/atcoder/abc190_f_shift_and_inversions.py` |
 | 100 | [Friends (ABC177 D)](https://atcoder.jp/contests/abc177/tasks/abc177_d) | AtCoder | DSU (tamanho do maior grupo) | `solucoes/atcoder/abc177_d_friends.py` |
 | 103 | [Permutation Subsequence (ABC352 D)](https://atcoder.jp/contests/abc352/tasks/abc352_d) | AtCoder | Argsort (posição de cada valor) + deque monotônico (mín e máx da janela) | `solucoes/atcoder/abc352_d_permutation_subsequence.py` |
+| 106 | [Choose Two and Eat One (ABC282 E)](https://atcoder.jp/contests/abc282/tasks/abc282_e) | AtCoder | Modelar como grafo completo + Kruskal (árvore geradora máxima) | `solucoes/atcoder/abc282_e_choose_two_and_eat_one.py` |
+| 107 | [Menagerie (ABC055 D)](https://atcoder.jp/contests/abc055/tasks/arc069_b) | AtCoder | Cascata forçada (testar os 4 começos) | `solucoes/atcoder/abc055_d_menagerie.py` |
 | 25 | [Two Sum](https://leetcode.com/problems/two-sum/) | LeetCode | Dicionário (complemento) | `solucoes/leetcode/two_sum.java` |
 | 26 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | LeetCode | Lista ligada | `solucoes/leetcode/remove_duplicates_from_sorted_list.py` |
 | 27 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | LeetCode | Ordenação | `solucoes/leetcode/merge_sorted_array.py` |
@@ -108,3 +112,4 @@ Só entra aqui depois do AC.
 | 81 | [Count Unguarded Cells in the Grid](https://leetcode.com/problems/count-unguarded-cells-in-the-grid/) | LeetCode | Grid (varrer nas 4 direções) | `solucoes/leetcode/count_unguarded_cells_in_the_grid.py` |
 | 82 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | LeetCode | Prefixo + dicionário | `solucoes/leetcode/subarray_sum_equals_k.py` |
 | 99 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | LeetCode | Melhor valor até aqui (mínimo de prefixo) | `solucoes/leetcode/best_time_to_buy_and_sell_stock.py` |
+| 108 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | LeetCode | Kadane com 2 estados (maior e menor produto) | `solucoes/leetcode/maximum_product_subarray.py` |
