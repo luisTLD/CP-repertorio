@@ -22,6 +22,7 @@ Só entra aqui depois do AC.
 | 102 | [Advertisement](https://cses.fi/problemset/task/1142) | CSES 1142 | Pilha monotônica (1º menor à esquerda e à direita de cada tábua) | `solucoes/cses/1142_advertisement.py` |
 | 104 | [Movie Festival](https://cses.fi/problemset/task/1629) | CSES 1629 | Interval scheduling (ordenar por fim) | `solucoes/cses/1629_movie_festival.py` |
 | 105 | [Sum of Two Values](https://cses.fi/problemset/task/1640) | CSES 1640 | Ordenar com o índice + dois ponteiros nas pontas | `solucoes/cses/1640_sum_of_two_values.py` |
+| 109 | [Subtree Queries](https://cses.fi/problemset/task/1137) | CSES 1137 | Euler tour (subárvore vira trecho) + Fenwick | `solucoes/cses/1137_subtree_queries.py` |
 | 4 | [Reverse Permutation (ABC465 C)](https://atcoder.jp/contests/abc465/tasks/abc465_c) | AtCoder | Construção nas duas pontas, deque | `solucoes/atcoder/abc465_c_reverse_permutation.py` |
 | 5 | [Skill Up (ABC167 C)](https://atcoder.jp/contests/abc167/tasks/abc167_c) | AtCoder | DFS enumerando escolhas (pilha), poda | `solucoes/atcoder/abc167_c_skill_up.py` |
 | 6 | [Plumage Palette (ABC464 C)](https://atcoder.jp/contests/abc464/tasks/abc464_c) | AtCoder | Offline com ponteiro, dicionário de contagem | `solucoes/atcoder/abc464_c_plumage_palette.py` |
@@ -53,6 +54,7 @@ Só entra aqui depois do AC.
 | 103 | [Permutation Subsequence (ABC352 D)](https://atcoder.jp/contests/abc352/tasks/abc352_d) | AtCoder | Argsort (posição de cada valor) + deque monotônico (mín e máx da janela) | `solucoes/atcoder/abc352_d_permutation_subsequence.py` |
 | 106 | [Choose Two and Eat One (ABC282 E)](https://atcoder.jp/contests/abc282/tasks/abc282_e) | AtCoder | Modelar como grafo completo + Kruskal (árvore geradora máxima) | `solucoes/atcoder/abc282_e_choose_two_and_eat_one.py` |
 | 107 | [Menagerie (ABC055 D)](https://atcoder.jp/contests/abc055/tasks/arc069_b) | AtCoder | Cascata forçada (testar os 4 começos) | `solucoes/atcoder/abc055_d_menagerie.py` |
+| 110 | [Melonpan (ABC487 C)](https://atcoder.jp/contests/abc487/tasks/abc487_c) | AtCoder | BFS em grid com regra de passo (alterna menor/maior) | `solucoes/atcoder/abc487_c_melonpan.py` |
 | 25 | [Two Sum](https://leetcode.com/problems/two-sum/) | LeetCode | Dicionário (complemento) | `solucoes/leetcode/two_sum.java` |
 | 26 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | LeetCode | Lista ligada | `solucoes/leetcode/remove_duplicates_from_sorted_list.py` |
 | 27 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | LeetCode | Ordenação | `solucoes/leetcode/merge_sorted_array.py` |
