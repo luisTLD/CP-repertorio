@@ -55,6 +55,7 @@ Só entra aqui depois do AC.
 | 106 | [Choose Two and Eat One (ABC282 E)](https://atcoder.jp/contests/abc282/tasks/abc282_e) | AtCoder | Modelar como grafo completo + Kruskal (árvore geradora máxima) | `solucoes/atcoder/abc282_e_choose_two_and_eat_one.py` |
 | 107 | [Menagerie (ABC055 D)](https://atcoder.jp/contests/abc055/tasks/arc069_b) | AtCoder | Cascata forçada (testar os 4 começos) | `solucoes/atcoder/abc055_d_menagerie.py` |
 | 110 | [Melonpan (ABC487 C)](https://atcoder.jp/contests/abc487/tasks/abc487_c) | AtCoder | BFS em grid com regra de passo (alterna menor/maior) | `solucoes/atcoder/abc487_c_melonpan.py` |
+| 112 | [Pigeon Swap (ABC395 D)](https://atcoder.jp/contests/abc395/tasks/abc395_d) | AtCoder | Rótulos indiretos: pombo → rótulo, ninho → rótulo e rótulo → ninho (trocar tudo em O(1)) | `solucoes/atcoder/abc395_d_pigeon_swap.py` |
 | 25 | [Two Sum](https://leetcode.com/problems/two-sum/) | LeetCode | Dicionário (complemento) | `solucoes/leetcode/two_sum.java` |
 | 26 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | LeetCode | Lista ligada | `solucoes/leetcode/remove_duplicates_from_sorted_list.py` |
 | 27 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | LeetCode | Ordenação | `solucoes/leetcode/merge_sorted_array.py` |
@@ -115,3 +116,4 @@ Só entra aqui depois do AC.
 | 82 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | LeetCode | Prefixo + dicionário | `solucoes/leetcode/subarray_sum_equals_k.py` |
 | 99 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | LeetCode | Melhor valor até aqui (mínimo de prefixo) | `solucoes/leetcode/best_time_to_buy_and_sell_stock.py` |
 | 108 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | LeetCode | Kadane com 2 estados (maior e menor produto) | `solucoes/leetcode/maximum_product_subarray.py` |
+| 111 | [Shortest Path in Binary Matrix](https://leetcode.com/problems/shortest-path-in-binary-matrix/) | LeetCode | BFS direto na matriz (8 direções) | `solucoes/leetcode/shortest_path_in_binary_matrix.py` |
