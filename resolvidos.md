@@ -23,6 +23,7 @@ Só entra aqui depois do AC.
 | 104 | [Movie Festival](https://cses.fi/problemset/task/1629) | CSES 1629 | Interval scheduling (ordenar por fim) | `solucoes/cses/1629_movie_festival.py` |
 | 105 | [Sum of Two Values](https://cses.fi/problemset/task/1640) | CSES 1640 | Ordenar com o índice + dois ponteiros nas pontas | `solucoes/cses/1640_sum_of_two_values.py` |
 | 109 | [Subtree Queries](https://cses.fi/problemset/task/1137) | CSES 1137 | Euler tour (subárvore vira trecho) + Fenwick | `solucoes/cses/1137_subtree_queries.py` |
+| 118 | [Restaurant Customers](https://cses.fi/problemset/task/1619) | CSES 1619 | Sweep line (eventos +1/−1; mais rápido com duas listas ordenadas) | `solucoes/cses/1619_restaurant_customers.py` |
 | 4 | [Reverse Permutation (ABC465 C)](https://atcoder.jp/contests/abc465/tasks/abc465_c) | AtCoder | Construção nas duas pontas, deque | `solucoes/atcoder/abc465_c_reverse_permutation.py` |
 | 5 | [Skill Up (ABC167 C)](https://atcoder.jp/contests/abc167/tasks/abc167_c) | AtCoder | DFS enumerando escolhas (pilha), poda | `solucoes/atcoder/abc167_c_skill_up.py` |
 | 6 | [Plumage Palette (ABC464 C)](https://atcoder.jp/contests/abc464/tasks/abc464_c) | AtCoder | Offline com ponteiro, dicionário de contagem | `solucoes/atcoder/abc464_c_plumage_palette.py` |
