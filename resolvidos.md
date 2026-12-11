@@ -1,7 +1,6 @@
 # resolvidos.md
 
-Problemas aceitos num juiz. Um `.py` por problema em `solucoes/<juiz>/`, com nome e link nas 2 primeiras linhas.
-Só entra aqui depois do AC.
+**Total: 118** · LeetCode 64 · AtCoder 36 · CSES 18
 
 | # | Problema | Juiz | Técnicas | Solução |
 |---|---|---|---|---|
