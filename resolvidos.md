@@ -119,3 +119,6 @@ Só entra aqui depois do AC.
 | 99 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | LeetCode | Melhor valor até aqui (mínimo de prefixo) | `solucoes/leetcode/best_time_to_buy_and_sell_stock.py` |
 | 108 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | LeetCode | Kadane com 2 estados (maior e menor produto) | `solucoes/leetcode/maximum_product_subarray.py` |
 | 111 | [Shortest Path in Binary Matrix](https://leetcode.com/problems/shortest-path-in-binary-matrix/) | LeetCode | BFS direto na matriz (8 direções) | `solucoes/leetcode/shortest_path_in_binary_matrix.py` |
+| 115 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | LeetCode | DP em duas strings (LCS) | `solucoes/leetcode/longest_common_subsequence.py` |
+| 116 | [Combinations](https://leetcode.com/problems/combinations/) | LeetCode | Backtracking | `solucoes/leetcode/combinations.py` |
+| 117 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | LeetCode | DP de palíndromo por tamanho | `solucoes/leetcode/longest_palindromic_substring.py` |
