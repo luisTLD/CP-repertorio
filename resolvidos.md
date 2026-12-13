@@ -1,6 +1,6 @@
 # resolvidos.md
 
-**Total: 119** · LeetCode 64 · AtCoder 36 · CSES 19
+**Total: 120** · LeetCode 65 · AtCoder 36 · CSES 19
 
 | # | Problema | Juiz | Técnicas | Solução |
 |---|---|---|---|---|
@@ -123,3 +123,4 @@
 | 115 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/) | LeetCode | DP em duas strings (LCS) | `solucoes/leetcode/longest_common_subsequence.py` |
 | 116 | [Combinations](https://leetcode.com/problems/combinations/) | LeetCode | Backtracking | `solucoes/leetcode/combinations.py` |
 | 117 | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | LeetCode | DP de palíndromo por tamanho | `solucoes/leetcode/longest_palindromic_substring.py` |
+| 120 | [Count Primes](https://leetcode.com/problems/count-primes/) | LeetCode | Crivo | `solucoes/leetcode/count_primes.py` |
