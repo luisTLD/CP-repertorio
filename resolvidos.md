@@ -1,6 +1,6 @@
 # resolvidos.md
 
-**Total: 120** · LeetCode 65 · AtCoder 36 · CSES 19
+**Total: 121** · LeetCode 65 · AtCoder 37 · CSES 19
 
 | # | Problema | Juiz | Técnicas | Solução |
 |---|---|---|---|---|
@@ -59,6 +59,7 @@
 | 112 | [Pigeon Swap (ABC395 D)](https://atcoder.jp/contests/abc395/tasks/abc395_d) | AtCoder | Rótulos indiretos: pombo → rótulo, ninho → rótulo e rótulo → ninho (trocar tudo em O(1)) | `solucoes/atcoder/abc395_d_pigeon_swap.py` |
 | 113 | [Bonfire (ABC398 D)](https://atcoder.jp/contests/abc398/tasks/abc398_d) | AtCoder | Mudar o referencial (mover a origem em vez da fumaça) + set | `solucoes/atcoder/abc398_d_bonfire.py` |
 | 114 | [ABCBA (ABC398 F)](https://atcoder.jp/contests/abc398/tasks/abc398_f) | AtCoder | Hash de string (maior sufixo palíndromo) | `solucoes/atcoder/abc398_f_abcba.py` |
+| 121 | [Forbidden Difference (ABC403 D)](https://atcoder.jp/contests/abc403/tasks/abc403_d) | AtCoder | Conflitos x e x + D viram linhas + DP pegar/não pegar (sem dois vizinhos) | `solucoes/atcoder/abc403_d_forbidden_difference.py` |
 | 25 | [Two Sum](https://leetcode.com/problems/two-sum/) | LeetCode | Dicionário (complemento) | `solucoes/leetcode/two_sum.java` |
 | 26 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | LeetCode | Lista ligada | `solucoes/leetcode/remove_duplicates_from_sorted_list.py` |
 | 27 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | LeetCode | Ordenação | `solucoes/leetcode/merge_sorted_array.py` |
