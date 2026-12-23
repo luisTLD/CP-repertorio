@@ -1,6 +1,6 @@
 # resolvidos.md
 
-**Total: 122** · LeetCode 65 · AtCoder 37 · CSES 20
+**Total: 123** · LeetCode 65 · AtCoder 37 · CSES 21
 
 | # | Problema | Juiz | Técnicas | Solução |
 |---|---|---|---|---|
@@ -25,6 +25,7 @@
 | 118 | [Restaurant Customers](https://cses.fi/problemset/task/1619) | CSES 1619 | Sweep line (eventos +1/−1; mais rápido com duas listas ordenadas) | `solucoes/cses/1619_restaurant_customers.py` |
 | 119 | [Shortest Routes II](https://cses.fi/problemset/task/1672) | CSES 1672 | Floyd-Warshall (não-dirigido, metade da matriz) | `solucoes/cses/1672_shortest_routes_ii.py` |
 | 122 | [Projects](https://cses.fi/problemset/task/1140) | CSES 1140 | Intervalos com peso: ordenar por fim + bisect + DP | `solucoes/cses/1140_projects.py` |
+| 123 | [Planets Queries I](https://cses.fi/problemset/task/1750) | CSES 1750 | Binary lifting em grafo funcional (k-ésimo sucessor) | `solucoes/cses/1750_planets_queries_i.py` |
 | 4 | [Reverse Permutation (ABC465 C)](https://atcoder.jp/contests/abc465/tasks/abc465_c) | AtCoder | Construção nas duas pontas, deque | `solucoes/atcoder/abc465_c_reverse_permutation.py` |
 | 5 | [Skill Up (ABC167 C)](https://atcoder.jp/contests/abc167/tasks/abc167_c) | AtCoder | DFS enumerando escolhas (pilha), poda | `solucoes/atcoder/abc167_c_skill_up.py` |
 | 6 | [Plumage Palette (ABC464 C)](https://atcoder.jp/contests/abc464/tasks/abc464_c) | AtCoder | Offline com ponteiro, dicionário de contagem | `solucoes/atcoder/abc464_c_plumage_palette.py` |
