@@ -1,6 +1,6 @@
 # resolvidos.md
 
-**Total: 123** · LeetCode 65 · AtCoder 37 · CSES 21
+**Total: 126** · LeetCode 65 · AtCoder 39 · CSES 22
 
 | # | Problema | Juiz | Técnicas | Solução |
 |---|---|---|---|---|
@@ -26,6 +26,7 @@
 | 119 | [Shortest Routes II](https://cses.fi/problemset/task/1672) | CSES 1672 | Floyd-Warshall (não-dirigido, metade da matriz) | `solucoes/cses/1672_shortest_routes_ii.py` |
 | 122 | [Projects](https://cses.fi/problemset/task/1140) | CSES 1140 | Intervalos com peso: ordenar por fim + bisect + DP | `solucoes/cses/1140_projects.py` |
 | 123 | [Planets Queries I](https://cses.fi/problemset/task/1750) | CSES 1750 | Binary lifting em grafo funcional (k-ésimo sucessor) | `solucoes/cses/1750_planets_queries_i.py` |
+| 124 | [Cycle Finding](https://cses.fi/problemset/task/1197) | CSES 1197 | Bellman-Ford: rodada extra acha ciclo negativo + reconstruir pelo pai | `solucoes/cses/1197_cycle_finding.py` |
 | 4 | [Reverse Permutation (ABC465 C)](https://atcoder.jp/contests/abc465/tasks/abc465_c) | AtCoder | Construção nas duas pontas, deque | `solucoes/atcoder/abc465_c_reverse_permutation.py` |
 | 5 | [Skill Up (ABC167 C)](https://atcoder.jp/contests/abc167/tasks/abc167_c) | AtCoder | DFS enumerando escolhas (pilha), poda | `solucoes/atcoder/abc167_c_skill_up.py` |
 | 6 | [Plumage Palette (ABC464 C)](https://atcoder.jp/contests/abc464/tasks/abc464_c) | AtCoder | Offline com ponteiro, dicionário de contagem | `solucoes/atcoder/abc464_c_plumage_palette.py` |
@@ -62,6 +63,8 @@
 | 113 | [Bonfire (ABC398 D)](https://atcoder.jp/contests/abc398/tasks/abc398_d) | AtCoder | Mudar o referencial (mover a origem em vez da fumaça) + set | `solucoes/atcoder/abc398_d_bonfire.py` |
 | 114 | [ABCBA (ABC398 F)](https://atcoder.jp/contests/abc398/tasks/abc398_f) | AtCoder | Hash de string (maior sufixo palíndromo) | `solucoes/atcoder/abc398_f_abcba.py` |
 | 121 | [Forbidden Difference (ABC403 D)](https://atcoder.jp/contests/abc403/tasks/abc403_d) | AtCoder | Conflitos x e x + D viram linhas + DP pegar/não pegar (sem dois vizinhos) | `solucoes/atcoder/abc403_d_forbidden_difference.py` |
+| 125 | [座圧 (ABC036 C)](https://atcoder.jp/contests/abc036/tasks/abc036_c) | AtCoder | Compressão de coordenadas (set + sort + dicionário) | `solucoes/atcoder/abc036_c_compressao.py` |
+| 126 | [Tree Game (ABC398 E)](https://atcoder.jp/contests/abc398/tasks/abc398_e) | AtCoder | Interativo + bipartido (2 cores com BFS) + paridade das jogadas | `solucoes/atcoder/abc398_e_tree_game.py` |
 | 25 | [Two Sum](https://leetcode.com/problems/two-sum/) | LeetCode | Dicionário (complemento) | `solucoes/leetcode/two_sum.java` |
 | 26 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | LeetCode | Lista ligada | `solucoes/leetcode/remove_duplicates_from_sorted_list.py` |
 | 27 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | LeetCode | Ordenação | `solucoes/leetcode/merge_sorted_array.py` |
