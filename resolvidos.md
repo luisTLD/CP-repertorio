@@ -1,6 +1,6 @@
 # resolvidos.md
 
-**Total: 126** · LeetCode 65 · AtCoder 39 · CSES 22
+**Total: 127** · LeetCode 65 · AtCoder 40 · CSES 22
 
 | # | Problema | Juiz | Técnicas | Solução |
 |---|---|---|---|---|
@@ -65,6 +65,7 @@
 | 121 | [Forbidden Difference (ABC403 D)](https://atcoder.jp/contests/abc403/tasks/abc403_d) | AtCoder | Conflitos x e x + D viram linhas + DP pegar/não pegar (sem dois vizinhos) | `solucoes/atcoder/abc403_d_forbidden_difference.py` |
 | 125 | [座圧 (ABC036 C)](https://atcoder.jp/contests/abc036/tasks/abc036_c) | AtCoder | Compressão de coordenadas (set + sort + dicionário) | `solucoes/atcoder/abc036_c_compressao.py` |
 | 126 | [Tree Game (ABC398 E)](https://atcoder.jp/contests/abc398/tasks/abc398_e) | AtCoder | Interativo + bipartido (2 cores com BFS) + paridade das jogadas | `solucoes/atcoder/abc398_e_tree_game.py` |
+| 127 | [Knapsack 2 (EDPC E)](https://atcoder.jp/contests/dp/tasks/dp_e) | AtCoder | Mochila com W grande: dp[valor] = menor peso | `solucoes/atcoder/edpc_e_knapsack_2.py` |
 | 25 | [Two Sum](https://leetcode.com/problems/two-sum/) | LeetCode | Dicionário (complemento) | `solucoes/leetcode/two_sum.java` |
 | 26 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | LeetCode | Lista ligada | `solucoes/leetcode/remove_duplicates_from_sorted_list.py` |
 | 27 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | LeetCode | Ordenação | `solucoes/leetcode/merge_sorted_array.py` |
